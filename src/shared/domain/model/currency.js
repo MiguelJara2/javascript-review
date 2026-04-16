@@ -1,0 +1,10 @@
+export class Currency {
+    static #VALID_CODES = ['USD','JPY','EUR','GBP'];
+    #code
+    constructor() {
+        if (!Currency.#VALID_CODES.includes(code))
+            throw new Error('Invalid currency code: ');
+
+    }
+
+}
