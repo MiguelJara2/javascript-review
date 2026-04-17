@@ -3,7 +3,7 @@ export class Currency {
     #code
     constructor() {
         if (!Currency.#VALID_CODES.includes(code))
-            throw new Error('Invalid currency code: ');
+            throw new Error(`Invalid currency code: ${code}. Must be one of ${Currency.#VALID_CODES.join(', ')}`);
 
     }
 
